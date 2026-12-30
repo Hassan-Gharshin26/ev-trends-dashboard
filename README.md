@@ -3,6 +3,11 @@
 An interactive dashboard about which electric vehicles (EVs) people own today. It is a case study of
 304,884 EVs registered in Washington State, USA (November 2026).
 
+- **Live dashboard:** https://ev-trends-dashboard.streamlit.app/
+- **Code:** https://github.com/Hassan-Gharshin26/ev-trends-dashboard
+
+If the live dashboard is asleep, click the button on the page to wake it up.
+
 - **BEV:** battery electric vehicle, runs only on a battery
 - **PHEV:** plug-in hybrid electric vehicle, has a battery and a petrol engine
 
